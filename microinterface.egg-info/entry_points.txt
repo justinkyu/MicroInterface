@@ -1,0 +1,2 @@
+[console_scripts]
+microinterface = microinterface.cli:main
