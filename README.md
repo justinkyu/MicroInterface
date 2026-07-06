@@ -49,3 +49,10 @@ Educational utility for viewing and understanding network interfaces.
 
 MIT License
 
+
+---
+
+## Screenshot
+
+![Demo](screenshots/demo.jpg)
+
